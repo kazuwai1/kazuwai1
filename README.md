@@ -20,15 +20,15 @@ Here are some ideas to get you started:
 - [anthy-dic-x68k](https://github.com/kazuwai1/anthy-dic-x68k) - "MoFEP"の Anthy エンジンから利用するかな漢字変換辞書
 
 ## ツール類
-- [see2](https://github.com/kazuwai1/see2) - x68kの名作ページャ "SEE" の改造版 JIS/EUC/UTF-8の閲覧ができたり、ZIP/XDFファイルの中を見ることができます
+- [see2](https://github.com/kazuwai1/see2) - x68kの名作ページャ "SEE" の改造版です  JIS/EUC/UTF-8の閲覧ができたり、ZIP/XDFファイルの中を見ることができます
 - [suckless-sbase_x68k](https://github.com/kazuwai1/suckless-sbase_x68k) - Suckless sbase のツール群のうち、ITA TOOLBOX などと被らないものを elf2x68k でビルドしました(HUPAIR対応)
 - [rc](https://github.com/kazuwai1/rc) - Byron Rakitzis が実装した rc クローンを x68k に移植しました
 - [libspawn](https://github.com/kazuwai1/libspawn) - elf2x68k から利用できる spawn*()関数のライブラリ(HUPAIR対応)
 - [HISPAT](https://github.com/kazuwai1/HISPAT) - HISTORY.Xのキーバインド emacsライクに変更するパッチ
-- [printvec](https://github.com/kazuwai1/printvec) - A tool for printing vector table in x68k - Human68k 上で各種ベクタを読みだして出力するツール
 - [editline_x68k](https://github.com/kazuwai1/editline_x68k) - editline ライブラリを gcc & XCライブラリ向けに移植したもの
-- [wadalabo_font_converter](https://github.com/kazuwai1/wadalabo_font_converter) - 和田研フォントから書体倶楽部フォントを生成するコンバータを書き直したもの
+- [wadalabo_font_converter](https://github.com/kazuwai1/wadalabo_font_converter) - 和田研フォントから書体倶楽部フォントを生成するコンバータを書き直したもの。変換済み丸ゴシックフォントも置いています。
 - [nkf-2.1.5](https://github.com/kazuwai1/nkf-2.1.5) - nkf-2.1.5 のリポジトリのクローン
+- [printvec](https://github.com/kazuwai1/printvec) - Human68k 上でMC68000上の各種ベクタを読みだして出力するツール
 
 ## プログラミング言語など
 - [lua55_x68k_elf2x68k](https://github.com/kazuwai1/lua55_x68k_elf2x68k) - lua-5.5系を elf2x68kでビルドしました
