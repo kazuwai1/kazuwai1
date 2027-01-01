@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 
 # kazuwai1 のリポジトリ一覧
 ## 日本語入力関連
-- [mofep](https://github.com/kazuwai1/mofep) - 日本語入力フロントエンドプロセッサ "MoFEP" です。変換エンジンが異なる以下の3バージョンがあります
+- [mofep](https://github.com/kazuwai1/mofep) - 日本語入力フロントエンドプロセッサ "MoFEP" です。変換エンジンが異なる以下の4バージョンがあります
   - MoFEP/A - Anthy版
   - MoFEP/C - Canna版
   - MoFEP/S - sj3版
