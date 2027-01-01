@@ -19,10 +19,12 @@ Here are some ideas to get you started:
   - MoFEP/A - Anthy版
   - MoFEP/C - Canna版
   - MoFEP/S - sj3版
+  - MoFEP/M - mzcjr版
 - [libanthy-x68k](https://github.com/kazuwai1/libanthy-x68k) - "MpFEP/A"に組み込む Anthy かな漢字変換エンジン
 - [anthy-dic-x68k](https://github.com/kazuwai1/anthy-dic-x68k) - "MoFEP/A"用のかな漢字変換辞書
 - [canna-librk-x68k](https://github.com/kazuwai1/canna-librk-x68k) - "MoFEP/C"に組み込む Canna かな漢字変換エンジンと変換用辞書
-- [sj3-x68k](https://github.com/kazuwai1/sj3-x68k) - "MoFEP/Sに組み込む sj3 かな漢字変換エンジンと変換用辞書
+- [sj3-x68k](https://github.com/kazuwai1/sj3-x68k) - "MoFEP/S"に組み込む sj3 かな漢字変換エンジンと変換用辞書
+- [mzcjr-x68k](https://github.com/kazuwai1/mzcjr-x68k) - "MoFEP/M"に組み込む mzcjr かな漢字変換エンジンと変換用辞書
 
 ## ツール類
 - [see2](https://github.com/kazuwai1/see2) - x68kの名作ページャ "SEE" の改造版です。 JIS/EUC/UTF-8の閲覧ができたり、ZIP/XDFファイルの中を見ることができます
