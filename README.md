@@ -27,7 +27,7 @@ Here are some ideas to get you started:
 - [mzcjr-x68k](https://github.com/kazuwai1/mzcjr-x68k) - "MoFEP/M"に組み込む mzcjr かな漢字変換エンジンと変換用辞書
 
 ## ツール類
-- [see2](https://github.com/kazuwai1/see2) - x68kの名作ページャ "SEE" の改造版です。 JIS/EUC/UTF-8の閲覧ができたり、ZIP/XDFファイルの中を見ることができます
+- [see2](https://github.com/kazuwai1/see2) - x68kの名作ページャ "SEE" の改造版です。 JIS/EUC/UTF-8ファイルのの閲覧ができたり、ZIP/XDFファイルの中を見ることができます
 - [suckless-sbase_x68k](https://github.com/kazuwai1/suckless-sbase_x68k) - Suckless sbase のツール群のうち、ITA TOOLBOX などと被らないものを elf2x68k でビルドしました(HUPAIR対応)
 - [rc](https://github.com/kazuwai1/rc) - Byron Rakitzis が実装した rc クローンを x68k に移植しました
 - [libspawn](https://github.com/kazuwai1/libspawn) - elf2x68k から利用できる spawn*()関数のライブラリ(HUPAIR対応)
